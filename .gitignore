@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Results and caches
+*.log
+
+# Data (large / not yours to redistribute)
+data/qa_pool/unused
+*.parquet
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.sam/
+.vllm/
+
+# Transcode cache
+/tmp/
+EOF
+
+results*
+
+.claude
+
+packaged_annotations

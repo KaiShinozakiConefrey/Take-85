@@ -1,0 +1,7 @@
+type: "checklist"
+pass_threshold: 0.5
+claim_cache: "results/claim_cache.json"
+llm:
+  type: "claude"
+  model_name: "claude-sonnet-4-6"
+  max_tokens: 512

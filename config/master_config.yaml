@@ -1,0 +1,21 @@
+llm:
+  type: "gemini"
+  model_name: "gemini-3.5-flash"
+  max_tokens: 4096
+
+inputs:
+  captions: true
+  captions_path: "/geovic/geovic/SF20K/captions.parquet"
+
+  audio2t: true
+  audio_path: "/geovic/geovic/SF20K/audio_splits/audio_flamingo_analysis.json"
+  sfx_path: "/geovic/geovic/SF20K/audio_splits/sfx_flamingo_analysis.json"
+
+  subtitles: true
+  subtitles_path: "/geovic/geovic/SF20K/subtitles.parquet"
+
+  frames: true
+  frames_dir: "/geovic/geovic/SF20K/keyframes"
+  n_frames: 20
+
+metadata_path: "/users/shinozaki/Movie-Audio-Intention/Benchmark/data/qa_pool/test_set_small.json"

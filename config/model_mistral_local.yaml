@@ -1,0 +1,4 @@
+type: "mistral"
+model_name: "mistral-small-24b"
+model_path: ""
+max_new_tokens: 256

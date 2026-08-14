@@ -1,0 +1,6 @@
+type: "llm_judge_graded"
+pass_threshold: 3
+llm:
+  type: "claude"
+  model_name: "claude-sonnet-4-6"
+  max_tokens: 8
